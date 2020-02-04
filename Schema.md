@@ -1,1 +1,1 @@
-This is the schema page.
+# Database Schema
