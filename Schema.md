@@ -17,15 +17,15 @@
 | zip_code     | integer   | not null                     |
 | state        | string    | not null                     |
 | city         | string    | not_null                     |
-| review_count | integer   | not null,indexed,foreign key |
+| review_count | integer   | not null, indexed,foreign key|
 | created_at   | datetime  | not null                     |
 | updated_at   | datetime  | not null                     |
 
 | column name | data type | details                      |
 |-------------|-----------|------------------------------|
-| id          | integer   | not null ,primary key        |
-| business_id | integer   | not null ,indexed,foreign key|
-| author_id   | integer   | not null ,indexed,foreign key|
+| id          | integer   | not null, primary key        |
+| business_id | integer   | not null, indexed,foreign key|
+| author_id   | integer   | not null, indexed,foreign key|
 | review      | string    | not null                     |
 | rating      | integer   | not null                     |
 | created_at  | datetime  | not null                     |
