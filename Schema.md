@@ -9,6 +9,9 @@
 | session_token   | string    | not null ,indexed,unique|
 | created_at      | datetime  | not null                |
 | updated_at      | datetime  | not null                |
+* index on username, unique: true
+* index on email, unique :true
+* index on session_token, unique: true
 
 ## reviews
 | column name | data type | details                      |
@@ -20,6 +23,9 @@
 | rating      | integer   | not null                     |
 | created_at  | datetime  | not null                     |
 | updated_at  | datetime  | not null                     |
+* author_id references users
+* business_id references businesses 
+* index on [:business_id, :author_id], unique: true
 
 ## businesses
 | column name  | data type | details                      |
@@ -33,3 +39,5 @@
 | review_count | integer   | not null, indexed,foreign key|
 | created_at   | datetime  | not null                     |
 | updated_at   | datetime  | not null                     |
+* review_count references users
+* index on review_count
