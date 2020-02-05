@@ -1,5 +1,7 @@
-# Welcome to my Fullstack_project wiki!
-## MVPList
+# Welcome to my Fullstack Project wiki!
+
 [MVPList](https://github.com/Codename-Chris/Fullstack_project/wiki/MVP-List)
-## Schema
+
 [Schema](https://github.com/Codename-Chris/Fullstack_project/wiki/Schema)
+
+[State Shape](https://github.com/Codename-Chris/Fullstack_project/wiki/State-Shape)
