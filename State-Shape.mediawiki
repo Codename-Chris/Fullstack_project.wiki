@@ -11,7 +11,7 @@
       2: {
         id: 2,
         username: "Codename_chris",
-        email: "whosmans@gmail.com",
+        email: "whosmans007@gmail.com",
         review_count: 2,
       },
       3: {
@@ -24,7 +24,7 @@
     reviews: {
       1: {
         id: 1,
-        review: "Lowkey my favorite spot when I get those late night munchies",
+        review: "Lowkey my favorite spot when I get those late night munchies.",
         author_id: 1,
         business_id: 3,
         rating: 5
