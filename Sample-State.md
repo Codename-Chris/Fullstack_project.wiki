@@ -5,19 +5,19 @@
         id: 1,
         username: "BettyWhite",
         email: "BdubsOG@aol.com",
-        review_count: 7,
+        review_count: 3,
       },
       2: {
         id: 2,
         username: "Codename_chris",
         email: "whosmans@gmail.com",
-        review_count: 3,
+        review_count: 2,
       },
       3: {
         id: 3,
         username: "sh4k3Nb4k3",
         email: "mastershake13@yahoo.com",
-        review_count: 2,
+        review_count: 1,
       },
     },
     reviews: {
