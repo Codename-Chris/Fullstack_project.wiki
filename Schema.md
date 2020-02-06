@@ -34,7 +34,7 @@
 | name         | string    | not null                     |
 | category     | string    | not null                     |
 | address      | string    | not null                     |
-| phone number | string    | not null                     |
+| phone number | integer   | not null                     |
 | website      | string    | not null                     |
 | review_count | integer   | not null, indexed,foreign key|
 | created_at   | datetime  | not null                     |
