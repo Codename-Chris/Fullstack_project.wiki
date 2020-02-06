@@ -17,7 +17,6 @@ The following routes, defined in `App`, will render components between `NavBar` 
      * `SessionForm`
      * `SignupForm`
 * `/search`
-     * `SearchMap`
      * `BusinessesIndex`
           * `BusinessesIndexItem`
 * `/users/:userId`
@@ -28,9 +27,9 @@ The following routes, defined in `App`, will render components between `NavBar` 
      * `BusinessesShow`
      * `ReviewIndex`
           * `ReviewIndexItem`
-* `/businesses/:businessId/review/new`
+* `/businesses/:businessId/reviews/new`
      * `ReviewForm`
-* `businesses/:businessId/review/:reviewId`
+* `businesses/:businessId/reviews/:reviewId`
      * `ReviewShow`
-* `businesses/:businessId/review/:reviewId/edit`
+* `businesses/:businessId/reviews/:reviewId/edit`
      * `ReviewForm`
