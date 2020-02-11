@@ -5,20 +5,17 @@
       1: {
         id: 1,
         username: "BettyWhite",
-        email: "BdubsOG@aol.com",
-        review_count: 3,
+        email: "BdubsOG@aol.com"
       },
       2: {
         id: 2,
         username: "Codename_chris",
-        email: "whosmans007@gmail.com",
-        review_count: 2,
+        email: "whosmans007@gmail.com"
       },
       3: {
         id: 3,
         username: "sh4k3Nb4k3",
-        email: "mastershake13@yahoo.com",
-        review_count: 1,
+        email: "mastershake13@yahoo.com"
       },
     },
     reviews: {
@@ -48,22 +45,18 @@
       1: {
         id: 1,
         name: "Ice C.R.E.A.M",
-        rating: 3.5,
         category: "Dessert",
         address: "35-01 Cherry St, New York, NY 11358",
         phone_number: "(718)123-4567",
-        website: "www.icecreamruleseverythingaroundme.com",
-        reviews_count: 3
+        website: "www.icecreamruleseverythingaroundme.com"
       },
       2: {
         id: 2,
         name: "Wise Guys Pizza",
-        rating: 4.5,
         category: "Italian/Pizza",
         address: "123 Pizza Ave, New York, NY 11007",
         phone_number: "(718)313-1991",
-        website: "www.wiseguyspizza.com",
-        reviews_count: 13
+        website: "www.wiseguyspizza.com"
       },
     },
     ui: {
