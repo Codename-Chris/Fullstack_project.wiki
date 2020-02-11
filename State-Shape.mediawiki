@@ -14,8 +14,8 @@
       },
       3: {
         id: 3,
-        username: "sh4k3Nb4k3",
-        email: "mastershake13@yahoo.com"
+        username: "Jiggy1",
+        email: "jiggy718@yahoo.com"
       },
     },
     reviews: {
