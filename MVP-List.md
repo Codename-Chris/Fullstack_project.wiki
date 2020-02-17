@@ -2,7 +2,7 @@
 
 ## 1. Hosting on Heroku
 ## 2. New account creation, login, and guest/demo login
-* Users can sign up , sign in, and log out
+* Users can sign up, sign in, and log out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (creating reviews/ratings)
 ## 3.Businesses
